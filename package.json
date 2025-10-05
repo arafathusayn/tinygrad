@@ -1,0 +1,61 @@
+{
+  "name": "tinygrad",
+  "version": "0.0.1",
+  "description": "A JavaScript/TypeScript autograd engine with operator overloading, inspired by micrograd",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:lib": "tsdown",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "prepublishOnly": "bun run build:lib"
+  },
+  "keywords": [
+    "autograd",
+    "neural-network",
+    "machine-learning",
+    "backpropagation",
+    "gradient-descent",
+    "operator-overloading",
+    "micrograd",
+    "deep-learning",
+    "automatic-differentiation",
+    "mlp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/plotly.js-dist-min": "^2.3.4",
+    "tsdown": "^0.15.6",
+    "typescript": "~5.9.3",
+    "unplugin-op-overloading": "^0.0.6",
+    "vite": "^7.1.7"
+  },
+  "dependencies": {
+    "plotly.js-dist-min": "^3.1.1"
+  }
+}

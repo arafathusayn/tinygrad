@@ -1,0 +1,19 @@
+# Source files
+src/
+
+# Config files
+*.config.ts
+tsconfig.json
+vite.config.ts
+CLAUDE.md
+
+# Demo files
+index.html
+
+# Development
+node_modules/
+.DS_Store
+*.log
+
+# Build artifacts (keep only dist/)
+.vite/
