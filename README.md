@@ -168,7 +168,7 @@ for (let i = 0; i < 100; i++) {
 
 ## Demo
 
-Check out the [interactive demo](https://github.com/yourusername/tinygrad) to see TinyGrad in action with:
+Check out the [interactive demo](index.html) to see TinyGrad in action with:
 - Real-time visualization of training progress
 - Decision boundary visualization
 - Interactive controls for learning rate and training steps
